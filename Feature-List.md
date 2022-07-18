@@ -3,8 +3,8 @@
 * Question Answers
 
 ### Endpoints
-* / Splash Page
-* / discover
+* / (Splash Page)
+* /discover
 ### Templates
 * Splash page with login options
 
