@@ -1,4 +1,4 @@
-# Sign-up
+## Sign-up
 
 "As a user, I want to sign-up and answer my questionnaire so that I can navigate and use the site.".
 
