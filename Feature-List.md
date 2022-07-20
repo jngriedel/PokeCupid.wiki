@@ -1,5 +1,3 @@
-
-
 ## Browse and Select Users based on location and "looking for"
 ### Models
 * Question Answers
@@ -12,7 +10,11 @@
 
 * Homepage/SearchPage with filtering of possible users/ include "Don't like what you see? Change Questionnaire answers"
 
-## Message other users 
+## Message other users - Full CRUD
+* user can create a message
+* user can read all their messages
+* user can edit messages
+* user can delete messages
 ### Models
 * User
 * Messages
@@ -24,7 +26,11 @@
 * User Page with message popup
 
 
-## Pokemon Personality Questionnaire 
+## Pokemon Personality Questionnaire - Partial CRUD
+* user can create new answers
+* user can read all their answers
+* user can edit answers
+
 ### Models
 
 ### Endpoints
@@ -32,7 +38,10 @@
 ### Templates
 * Modal with 15-30 pokemon questions that can be visited after account creation, but is necessary on account creation
 
-## Matching
+## Matching - Partial CRUD
+* user can create a match
+* user can read all their matches
+* user can unmatch
 ### Models
 * Matches
 ### Endpoints
