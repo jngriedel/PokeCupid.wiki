@@ -28,6 +28,7 @@
 * Pokemon
 
 ### Endpoints
+* /user/:userId/message
 ### Templates
 * User Page with message popup
 
@@ -38,6 +39,7 @@
 ### Models
 
 ### Endpoints
+* /sign-up
 ### Templates
 * Modal with 15-30 pokemon questions that can be visited after account creation, but is necessary on account creation
 ### Wireframes/Sketches
@@ -46,6 +48,7 @@
 ### Models
 * Matches
 ### Endpoints
+* /matches
 ### Templates
 * Matches Page
 ### Wireframes/Sketches
@@ -53,7 +56,6 @@
 
 ## Match Percentage
 ### Models
-### Endpoints
 ### Wireframes/Sketches
 
 ## Bonus: Blocking Users
