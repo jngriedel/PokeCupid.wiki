@@ -12,3 +12,11 @@ This page displays the sign-up form with email, password and confirmed password.
 # /
 This page is the home/landing page that displays the intro text and the sign-up and login buttons
  * GET /
+
+# /discover
+# /profile
+
+* GET / profile/questions
+* POST / profile/questions
+# /user
+# /
