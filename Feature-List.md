@@ -10,6 +10,14 @@
 
 * Homepage/SearchPage with filtering of possible users/ include "Don't like what you see? Change Questionnaire answers"
 
+
+## User Images - Full CRUD
+* user can upload an Image with Title
+* user can see all of their images
+* user can edit image URLs or Titles
+* user can delete images
+
+
 ## Message other users - Full CRUD
 * user can create a message
 * user can read all their messages
