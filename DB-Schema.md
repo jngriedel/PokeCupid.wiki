@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/19957902/180043772-a183b914-ec4c-42cd-aa43-ec16c7831552.png)
+![image](https://user-images.githubusercontent.com/19957902/180043953-44c7d9ef-9626-4e30-ada6-eeda2bd3ac26.png)
 
 ## Pokemon
 | Column Name   | Data Type     | detail |
@@ -21,6 +21,7 @@
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, Not Null |
 | name      | VARCHAR      |   Not Null  |
+| email      | VARCHAR      |   Not Null, Unique |
 | bio      | VARCHAR      |   Not Null  |
 | hashedPassword      | VARCHAR      |   Not Null  |
 | pokemonId      | VARCHAR      |   Not Null  |
