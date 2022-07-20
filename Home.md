@@ -9,3 +9,5 @@ PokeCupid is a Pokemon themed clone of OkCupid. Users are quizzed on their pokem
 [Front-End-Routes](https://github.com/jngriedel/PokeCupid/wiki/Front-End-Routes)
 
 [User Stories](https://github.com/jngriedel/PokeCupid/wiki/User-Stories)
+
+[WireFrames](https://github.com/jngriedel/PokeCupid/wiki/WireFrames)
