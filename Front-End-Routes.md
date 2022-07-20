@@ -14,9 +14,23 @@ This page is the home/landing page that displays the intro text and the sign-up 
  * GET /
 
 # /discover
-# /profile
+This page displays potential matches to the user and allows them to sort the profiles based on various criteria.
+* GET /discover
 
-* GET / profile/questions
-* POST / profile/questions
+# /profile
+This page displays the user profile. One can also edit their personal info and questionnaire answers
+* GET /profile
+* PUT /profile   Update the profile information
+
+* GET /profile/questions View all answers for the profile
+* PUT /profile/questions Update question answers
+
 # /user
+This page displays another user's profile, including their images and bio. A user can like them or message them. 
+
+* GET /user/:userId
+* POST /user/:userId/message
+
 # /matches
+This page displays all the matches a user has
+* GET /matches
