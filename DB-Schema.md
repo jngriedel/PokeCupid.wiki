@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/19957902/180033463-d2c8bcac-6cfa-4457-b7f6-6d6243cca961.png)
+![image](https://user-images.githubusercontent.com/19957902/180043689-a0aa3342-d352-403d-bb2e-c70e62eaa8c1.png)
 
 ## Pokemon
 | Column Name   | Data Type     | detail |
