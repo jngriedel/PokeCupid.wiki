@@ -1,9 +1,7 @@
 ## Sign-up
 
 * "As a user, I want to sign-up and answer my questionnaire so that I can navigate and use the site.".
-  * When I'm on the "/" route -or- "Home Page"
-  * Then there will be a "Sign Up" button at the top right of the screen that opens a sign-up form to create an account.
-
+  * Acceptance Criteria: Once the sign-up form is submitted, the user is logged in as the newly created user and is redirected to the discover page.
 
 ## Log-in
 
