@@ -5,6 +5,7 @@
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, Not Null |
 | name      | VARCHAR      |   Not Null  |
+| imgUrl      | VARCHAR      |   Not Null  |
 | type      | VARCHAR      |   Not Null  |
 | personality      | VARCHAR      |   Not Null  |
 
