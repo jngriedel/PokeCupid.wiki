@@ -34,7 +34,7 @@
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, Not Null |
 | imgUrl      | VARCHAR      |   Not Null  |
-| title      | VARCHAR      |   Not Null  |
+| title      | VARCHAR      |     |
 | userId      | integer      |   Not Null  |
 
 ## Matches
