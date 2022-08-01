@@ -1,10 +1,9 @@
 # /log-in
-This page displays the log-in form with email and password, as well as the demo user log-in and sign-up options. The log-in route will also include the pokemon questionnaire
- * GET /log-in
+The login page is a modal on the splash page. Posting to this route logs the user in.
  * POST /log-in
 # /log-out
 This route will log the user out and redirect to the login page
- * POST /log-out
+ * GET /log-out
 # /sign-up
 This page displays the sign-up form with email, password and confirmed password.
  * GET /sign-up
@@ -20,17 +19,26 @@ This page displays potential matches to the user and allows them to sort the pro
 # /profile
 This page displays the user profile. One can also edit their personal info and questionnaire answers
 * GET /profile
-* PUT /profile   Update the profile information
+* PUT /users/:userId/:property   Update the profile information
 
-* GET /profile/questions View all answers for the profile
-* PUT /profile/questions Update question answers
 
 # /user
-This page displays another user's profile, including their images and bio. A user can like them or message them. 
+This page displays another user's profile, including their images and bio. 
 
-* GET /user/:userId
-* POST /user/:userId/message
+* GET /users/:userId Display user information
+* POST /user/:userId/images Add a new image
 
 # /matches
-This page displays all the matches a user has
-* GET /matches
+This page displays all the matches a user has. From this page a user can message their messages
+* GET /matches display matches page
+* GET /matches/:userId Get all matches for user
+* POST /matches/pass Mark a user as passed or not interested in
+
+# /messages
+* GET /messages/:matchId Get all messages for this match
+* POST /messages post a new message
+* PUT and DELETE /messages/:messageId edit or delete a message
+
+# /images
+* DELETE /images/:imageId Delete an image
+* PATCH /images/:imageId Edit an image
