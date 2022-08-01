@@ -8,13 +8,13 @@
 ### Templates
 * Splash page with login options
 
-* Homepage/SearchPage with filtering of possible users/ include "Don't like what you see? Change Questionnaire answers"
+
 
 
 ## User Images - Full CRUD
 * user can upload an Image with Title
 * user can see all of their images
-* user can edit image URLs or Titles
+* user can edit image Titles
 * user can delete images
 
 
@@ -29,9 +29,10 @@
 * Pokemon
 
 ### Endpoints
-* /user/:userId/message
+* /messages/:matchId  all the messages on a match
+* /messages/:messageId Edit or Delete message
 ### Templates
-* User Page with message popup
+* User Page
 
 
 ## Pokemon Personality Questionnaire - Partial CRUD
@@ -44,12 +45,11 @@
 ### Endpoints
 * /sign-up
 ### Templates
-* Modal with 15-30 pokemon questions that can be visited after account creation, but is necessary on account creation
+* Page with 15-30 pokemon questions that can be visited after account creation, but is necessary on account creation
 
 ## Matching - Partial CRUD
 * user can create a match
 * user can read all their matches
-* user can unmatch
 ### Models
 * Matches
 ### Endpoints
@@ -58,9 +58,9 @@
 * Matches Page
 
 
-## Match Percentage
-### Models
-### Wireframes/Sketches
+## Match Percentage 
+* User's answers are compared with other users answers to determine Match Percentage
+
 
 ## Bonus: Blocking Users
 ### Models
