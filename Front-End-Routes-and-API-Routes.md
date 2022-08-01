@@ -36,7 +36,7 @@ This page displays all the matches a user has. From this page a user can message
 
 # /messages
 * GET /messages/:matchId Get all messages for this match
-* POST /messages post a new message
+* POST /messages Post a new message
 * PUT and DELETE /messages/:messageId edit or delete a message
 
 # /images
