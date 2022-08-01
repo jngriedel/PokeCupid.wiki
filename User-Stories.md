@@ -14,10 +14,8 @@
    * Acceptance Criteria: User is logged in with demo-user criteria and can use the site as a logged-in user
 ## Discover
 
-*  "As a user, I want to see a layout of users with high match percentage on the discover page".
+*  "As a user, I want to see a stack of users with match percentages".
    *  Acceptance Criteria: User can view page when navigating to the /discover route.
-*  "As a user, I want to be able to sort profiles based on location, and 'looking for' ".
-   * Acceptance Criteria: Profiles are sorted upon changing the selector
 *  "As a user, I should be able to click on the profiles and be navigated to the other user's whole profile page ".
    * Acceptance Criteria: The user profile that was clicked on is displayed
 
@@ -38,7 +36,7 @@
 
 ## Messaging another User
 
-*  "As a user, I want to be able to click a message button if I've matched with a user so that I can send them a message".
+*  "As a user, I want to be able to click a match and message that matched user."
    * Acceptance Criteria: User sees unique message popup window that they can interact with
 *  "As a user, I want to be able to read, update, or delete my messages in a chat".
    * Acceptance Criteria: User can see all messages between them and matched user, with buttons for editing and deleting next to their messages only
