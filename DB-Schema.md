@@ -43,6 +43,9 @@
 | id            | integer       | PK, Not Null |
 | userId      | integer      |   Not Null  |
 | userId2      | integer      |   Not Null  |
+| matched      | boolean      |     |
+| createdAt      | timestamp     |  Not Null   |
+| matchTime     | timestamp     |     |
 
 ## Messages
 | Column Name   | Data Type     | detail |
@@ -51,6 +54,8 @@
 | content      | VARCHAR      |   Not Null  |
 | userId      | integer      |   Not Null  |
 | matchId      | integer      |   Not Null  |
+| createdAt    | timestamp      |   Not Null  |
+
 
 
 
